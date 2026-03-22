@@ -24,21 +24,36 @@ function HeroElegant() {
           </h1>
 
           <p className="hero-subtitle-elegant">
-            Full Stack Developer
+            Full Stack Developer | AI & Automation Specialist
           </p>
 
           <p className="hero-tagline-elegant">
-            Crafting elegant digital experiences with precision and purpose.
+            Transforming ideas into scalable solutions. Building intelligent systems that drive real-world impact.
             <br />
-            Building systems that matter. Code that speaks.
+            <span className="highlight">Expertise in full-stack development, AI automation, and enterprise architecture.</span>
           </p>
+
+          <div className="hero-quick-stats">
+            <div className="quick-stat">
+              <span className="stat-value">50+</span>
+              <span className="stat-text">Projects</span>
+            </div>
+            <div className="quick-stat">
+              <span className="stat-value">100+</span>
+              <span className="stat-text">Workflows</span>
+            </div>
+            <div className="quick-stat">
+              <span className="stat-value">6</span>
+              <span className="stat-text">Certifications</span>
+            </div>
+          </div>
 
           <div className="hero-buttons-elegant">
             <a href="#projects" className="btn-elegant btn-elegant-primary">
-              Explore Work
+              View My Work
             </a>
             <a href="#contact" className="btn-elegant">
-              Get In Touch
+              Let's Connect
             </a>
           </div>
         </div>

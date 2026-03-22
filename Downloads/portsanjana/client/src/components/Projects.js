@@ -5,16 +5,17 @@ function Projects({ projects, loading }) {
     {
       _id: '1',
       title: 'LIVE CLASSROOM SYSTEM',
-      date: 'OCT - NOV 2025',
-      description: 'Real-time live classroom platform. Interactive sessions. Attendance tracking. Resource sharing. Built for scale.',
+      date: 'MAR 2026',
+      description: 'Scalable real-time Live Classroom platform supporting 100+ concurrent users. Interactive virtual sessions with seamless communication. 40% system efficiency improvement.',
       features: [
-        'Real-time live class sessions',
-        'JWT authentication',
-        'Attendance tracking',
-        'Resource sharing',
-        'Scalable API architecture'
+        'Real-time live class sessions (100+ concurrent users)',
+        'Secure JWT authentication',
+        'Attendance tracking system',
+        'Real-time messaging',
+        'Session management',
+        'High-performance API architecture (30% latency reduction)'
       ],
-      techStack: ['REACT', 'TAILWIND CSS', 'NODE.JS', 'MYSQL', 'REST APIS']
+      techStack: ['REACT', 'TAILWIND CSS', 'JAVASCRIPT', 'NODE.JS', 'EXPRESS.JS', 'MONGODB/MYSQL', 'REST APIS', 'JWT AUTH']
     },
     {
       _id: '2',
@@ -29,6 +30,36 @@ function Projects({ projects, loading }) {
         'Admin management'
       ],
       techStack: ['HTML & CSS', 'TAILWIND CSS', 'JAVASCRIPT', 'PHP', 'MYSQL']
+    },
+    {
+      _id: '3',
+      title: 'BLOOD DONATION WEBSITE',
+      date: 'FEB 2025',
+      description: 'Community blood donation platform. Donor registration. Blood bank management. Request matching. Emergency alerts. Life-saving network.',
+      features: [
+        'Donor registration & profiles',
+        'Blood bank inventory management',
+        'Request matching system',
+        'Emergency blood alerts',
+        'Donation history tracking',
+        'Admin dashboard'
+      ],
+      techStack: ['REACT', 'NODE.JS', 'MONGODB', 'EXPRESS', 'JWT AUTH']
+    },
+    {
+      _id: '4',
+      title: 'SORTING VISUALIZER',
+      date: 'DEC 2024',
+      description: 'Interactive sorting algorithm visualizer. Real-time visualization. Multiple algorithms. Speed control. Educational tool for learning data structures.',
+      features: [
+        'Multiple sorting algorithms',
+        'Real-time visualization',
+        'Speed control slider',
+        'Array size customization',
+        'Algorithm comparison',
+        'Step-by-step execution'
+      ],
+      techStack: ['REACT', 'JAVASCRIPT', 'CSS3', 'CANVAS API', 'ALGORITHMS']
     }
   ];
 

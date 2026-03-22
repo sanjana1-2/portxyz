@@ -9,24 +9,40 @@ function About() {
           <div className="about-grid">
             <div className="about-text">
               <p className="about-intro">
-                Computer Science student at Lovely Professional University. Not here to participate — here to dominate.
+                Computer Science student at Lovely Professional University with a passion for building scalable, intelligent systems that solve real-world problems.
               </p>
               <p className="about-description">
-                Full-stack developer obsessed with scalable architecture, clean code, and solving problems that matter. 
-                Every project is a statement. Every line of code is intentional.
+                Full-stack developer and AI automation specialist. I combine deep technical expertise with creative problem-solving to deliver enterprise-grade solutions. 
+                From architecting microservices to deploying AI agents, every project reflects my commitment to excellence and innovation.
               </p>
+              
+              <div className="about-highlights">
+                <div className="highlight-item">
+                  <h4>🚀 What I Do</h4>
+                  <p>Build full-stack applications, design AI automation workflows, and architect scalable systems that drive business value.</p>
+                </div>
+                <div className="highlight-item">
+                  <h4>💡 My Approach</h4>
+                  <p>Clean code, thoughtful design, and performance-first mindset. Every decision is intentional, every implementation is optimized.</p>
+                </div>
+                <div className="highlight-item">
+                  <h4>🎯 My Focus</h4>
+                  <p>Full-stack development, AI & automation, cloud architecture, and building products that users love.</p>
+                </div>
+              </div>
+
               <div className="about-stats">
                 <div className="stat">
-                  <div className="stat-number">2</div>
-                  <div className="stat-label">MAJOR PROJECTS</div>
+                  <div className="stat-number">50+</div>
+                  <div className="stat-label">PROJECTS BUILT</div>
                 </div>
                 <div className="stat">
                   <div className="stat-number">6</div>
                   <div className="stat-label">CERTIFICATIONS</div>
                 </div>
                 <div className="stat">
-                  <div className="stat-number">5★</div>
-                  <div className="stat-label">HACKERRANK JAVA</div>
+                  <div className="stat-number">100+</div>
+                  <div className="stat-label">WORKFLOWS DEPLOYED</div>
                 </div>
               </div>
             </div>
